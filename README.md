@@ -29,7 +29,7 @@ I also build AI-powered systems using **LLMs, RAG, NLP, knowledge graphs, embedd
 
 I care about understanding systems end-to-end — from API request lifecycles and database queries to asynchronous processing, caching, concurrency, and distributed architectures.
 
-* 🐍 Python-focused developer
+* 🐍 Python
 * ⚙️ Backend engineering with FastAPI & Django
 * 🗄️ PostgreSQL, TimescaleDB, MySQL & SQL
 * 🤖 LLMs, RAG, NLP & AI systems
