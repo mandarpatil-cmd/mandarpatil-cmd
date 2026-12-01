@@ -1,429 +1,137 @@
-<h1 align="center">Hi 👋, I'm Mandar Patil</h1>
+<h1 align="center">Hi, I'm Mandar Patil</h1>
 
-<h3 align="center">Software Developer | Backend Engineer | Python | AI Engineering</h3>
-
-<p align="center">
-  <a href="https://github.com/mandarpatil-cmd">
-    <img src="https://komarev.com/ghpvc/?username=mandarpatil-cmd&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
-  </a>
-</p>
+<h3 align="center">Computer Science Student · Backend Engineering · AI Systems</h3>
 
 <p align="center">
   <a href="https://github.com/mandarpatil-cmd">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GitHub-mandarpatil--cmd-181717?style=for-the-badge&logo=github" alt="GitHub" />
   </a>
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-</p>
-
----
-
-## 🚀 About Me
-
-I'm a Computer Science student at **VIT Pune** focused on building backend systems, scalable APIs, intelligent applications, and data-driven software.
-
-My primary programming language is **Python**, with a strong focus on **FastAPI, Django, PostgreSQL, SQLAlchemy, REST APIs, and system design**.
-
-I also build AI-powered systems using **LLMs, RAG, NLP, knowledge graphs, embeddings, and machine learning**, and enjoy solving engineering problems involving algorithms, optimization, and large-scale data.
-
-I care about understanding systems end-to-end — from API request lifecycles and database queries to asynchronous processing, caching, concurrency, and distributed architectures.
-
-* 🐍 Python
-* ⚙️ Backend engineering with FastAPI & Django
-* 🗄️ PostgreSQL, TimescaleDB, MySQL & SQL
-* 🤖 LLMs, RAG, NLP & AI systems
-* 🧠 Data Structures & Algorithms
-* 🕸️ Knowledge graphs & graph algorithms
-* ⚡ Async processing, Redis & WebSockets
-* 🐳 Docker & containerized development
-* 🏗️ System design & scalable architectures
-* 🐧 Linux-based development
-
----
-
-# 🛠️ Tech Stack
-
-### Languages
-
-<p align="left">
-<a href="https://www.python.org/" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="45" height="45"/>
-</a>
-
-<a href="https://isocpp.org/" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="45" height="45"/>
-</a>
-
-<a href="https://www.java.com/" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="45" height="45"/>
-</a>
-
-<a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="45" height="45"/>
-</a>
-
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="45" height="45"/>
-</a>
-</p>
-
-### Backend & Web
-
-<p align="left">
-<a href="https://fastapi.tiangolo.com/" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="45" height="45"/>
-</a>
-
-<a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer">
-<img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="Django" width="45" height="45"/>
-</a>
-
-<a href="https://react.dev/" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="React" width="45" height="45"/>
-</a>
-
-<a href="https://nodejs.org/" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="45" height="45"/>
-</a>
-
-<a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" width="45" height="45"/>
-</a>
-
-<a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" width="45" height="45"/>
-</a>
-</p>
-
-### Databases & Data
-
-<p align="left">
-<a href="https://www.postgresql.org/" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="PostgreSQL" width="45" height="45"/>
-</a>
-
-<a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="45" height="45"/>
-</a>
-
-<a href="https://www.sqlite.org/" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" alt="SQLite" width="45" height="45"/>
-</a>
-
-<a href="https://redis.io/" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="45" height="45"/>
-</a>
-
-<a href="https://www.mongodb.com/" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="45" height="45"/>
-</a>
-</p>
-
-**Also:** TimescaleDB · SQLAlchemy · SQLModel · Neo4j
-
-### AI / Machine Learning
-
-<p align="left">
-<a href="https://pytorch.org/" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="45" height="45"/>
-</a>
-
-<a href="https://scikit-learn.org/" target="_blank" rel="noreferrer">
-<img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="Scikit-learn" width="45" height="45"/>
-</a>
-
-<a href="https://huggingface.co/" target="_blank" rel="noreferrer">
-<img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" alt="Hugging Face" width="45" height="45"/>
-</a>
-</p>
-
-**Also:** LLMs · RAG · Embeddings · NLP · Vector Search · Knowledge Graphs · Model Optimization
-
-### Infrastructure & Tools
-
-<p align="left">
-<a href="https://www.docker.com/" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="45" height="45"/>
-</a>
-
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-<img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="45" height="45"/>
-</a>
-
-<a href="https://www.linux.org/" target="_blank" rel="noreferrer">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="45" height="45"/>
-</a>
-</p>
-
-**Also:** GitHub · Docker Compose · WebSockets · BullMQ · Octokit · D3.js
-
----
-
-# 🔥 Featured Projects
-
-## 🧠 AI Code Intelligence & Repository Analysis Platform
-
-**React · Node.js · MongoDB · Neo4j · Redis · Groq LLM**
-
-A full-stack AI platform that analyzes GitHub repositories and transforms source code into searchable, structured engineering knowledge.
-
-### Key Engineering Work
-
-* Built an asynchronous **BullMQ + Redis pipeline** for repository analysis and pull-request review.
-* Parsed **JavaScript, Python, and Java** source code into ASTs using Tree-sitter.
-* Modeled files, functions, contributors, and relationships in a **Neo4j knowledge graph**.
-* Implemented **RAG** by chunking and embedding parsed source code.
-* Enabled natural-language codebase Q&A with **file- and function-level citations**.
-* Built an AI-powered pull-request review assistant using GitHub diffs retrieved through Octokit.
-* Generated structured security and code-quality feedback.
-* Generated repository, file, and function-level onboarding summaries.
-* Cached analysis insights in MongoDB.
-* Added PDF report generation and secure public sharing.
-
-**Concepts:** `AST Parsing` `RAG` `LLMs` `Knowledge Graphs` `Embeddings` `Async Workers` `Redis` `Neo4j` `MongoDB`
-
-🔗 **[Repository](YOUR_REPO_ANALYZER_LINK)**
-
----
-
-## 📈 Time-Series Analytics Platform
-
-**FastAPI · PostgreSQL · TimescaleDB · SQLModel · SQLAlchemy · Docker**
-
-A backend analytics microservice designed for ingestion, aggregation, and querying of high-volume time-series data.
-
-### Key Engineering Work
-
-* Built a **FastAPI analytics API** for time-series ingestion and querying.
-* Designed type-safe models using **SQLModel, Pydantic, and SQLAlchemy**.
-* Used PostgreSQL with **TimescaleDB** for high-volume time-series workloads.
-* Converted PostgreSQL tables into **TimescaleDB hypertables** for optimized time-series storage.
-* Implemented configurable **time-bucket aggregation endpoints** for analytics and trend analysis.
-* Designed APIs around analytical workloads rather than simple CRUD operations.
-* Containerized development and production environments using **Docker and Docker Compose**.
-
-**Concepts:** `Time-Series Databases` `Hypertables` `Aggregation` `PostgreSQL` `SQLAlchemy` `FastAPI` `Docker` `Query Optimization`
-
-🔗 **[Repository](YOUR_ANALYTICS_API_LINK)**
-
----
-
-## 🧠 TimetableAI — Intelligent Schedule Generator
-
-**FastAPI · React 18 · Vite · DSatur · Simulated Annealing · WebSockets · D3.js**
-
-A full-stack, algorithm-driven timetable generation system combining **DSatur Graph Coloring** with **Simulated Annealing** to generate conflict-free schedules while optimizing soft constraints.
-
-### Key Engineering Work
-
-* Modeled timetable generation as a **graph-coloring problem**.
-* Represented lecture sessions as graph nodes and conflicts as graph edges.
-* Implemented **DSatur Graph Coloring** to construct an initial conflict-free schedule.
-* Used **Simulated Annealing** to optimize soft constraints.
-* Added candidate validation to prevent teacher and student-group conflicts.
-* Built real-time algorithm visualization using **D3.js and WebSockets**.
-* Added timetable filtering by student group, teacher, and classroom/lab.
-* Implemented CSV export and print-friendly timetable views.
-* Built automated tests for graph coloring, conflict prevention, room assignment, and REST endpoints.
-* Added Docker-based development and production setup.
-
-### Algorithm Pipeline
-
-```text
-Subjects / Teachers / Groups
-            │
-            ▼
-       Conflict Graph
-            │
-            ▼
-    DSatur Graph Coloring
-            │
-            ▼
-    Conflict-Free Schedule
-            │
-            ▼
-    Simulated Annealing
-            │
-            ▼
-   Soft-Constraint Optimization
-            │
-            ▼
-      Final Timetable
-```
-
-**Concepts:** `Graph Coloring` `Constraint Satisfaction` `Optimization` `Simulated Annealing` `WebSockets` `D3.js` `REST APIs` `Automated Testing`
-
-🔗 **[Repository](YOUR_TIMETABLE_REPO_LINK)**
-
----
-
-## 🌱 Green AI Agent
-
-**Python · FastAPI · Scikit-learn · PyTorch · Transformers · SQLite · CodeCarbon**
-
-An energy-efficient email classification system using a cascading model architecture to reduce unnecessary expensive inference.
-
-```text
-Email
-  │
-  ▼
-TF-IDF + Logistic Regression
-  │
-  ├── Confident ──► Prediction
-  │
-  └── Uncertain
-          │
-          ▼
-       DistilBERT
-          │
-          ├── Confident ──► Prediction
-          │
-          └── Uncertain
-                  │
-                  ▼
-               DeBERTa
-```
-
-**Concepts:** `Model Cascading` · `NLP` · `Inference Optimization` · `FastAPI` · `Transformers` · `Carbon-Aware AI`
-
-🔗 **[Repository](YOUR_GREEN_AI_LINK)**
-
----
-
-## 🏋️ FitBuddy — AI Fitness Plan Generator
-
-**FastAPI · Gemini · SQLite · Jinja2**
-
-An AI-powered application that generates personalized workout plans and nutrition recommendations using a FastAPI backend and generative AI.
-
-**Concepts:** `REST APIs` · `LLM Integration` · `Request Validation` · `Database Persistence` · `Backend Architecture`
-
-🔗 **[Repository](YOUR_FITBUDDY_LINK)**
-
----
-
-## 📦 Django Inventory Management System
-
-**Python · Django · Django REST Framework · SQL**
-
-A backend-focused inventory management application covering CRUD operations, Django ORM, model relationships, forms, authentication, templates, and REST API development.
-
-**Concepts:** `Django ORM` · `CRUD` · `Model Relationships` · `Authentication` · `REST APIs`
-
-🔗 **[Repository](YOUR_DJANGO_PROJECT_LINK)**
-
----
-
-# 🧠 Computer Science & Problem Solving
-
-I regularly practice Data Structures & Algorithms with an emphasis on understanding the reasoning behind optimal solutions rather than memorizing patterns.
-
-**Areas:**
-
-`Arrays` · `Strings` · `Hashing` · `Linked Lists` · `Stacks` · `Queues` · `Trees` · `Graphs` · `Binary Search` · `Greedy` · `Backtracking` · `Dynamic Programming` · `Bit Manipulation` · `Sliding Window` · `Two Pointers`
-
-I'm particularly interested in:
-
-* Algorithmic optimization
-* Graph algorithms
-* Constraint solving
-* Database performance
-* Backend scalability
-* Distributed processing
-* AI system architecture
-
----
-
-# 🏗️ Engineering Focus
-
-```text
-Backend Engineering
-├── FastAPI
-├── Django
-├── REST APIs
-├── Authentication & Security
-├── Async Programming
-├── WebSockets
-└── Production Architecture
-
-Databases
-├── PostgreSQL
-├── TimescaleDB
-├── SQLAlchemy
-├── Indexing
-├── Transactions
-├── Query Optimization
-└── Database Scaling
-
-AI Engineering
-├── LLM Applications
-├── RAG
-├── Embeddings
-├── Vector Search
-├── Knowledge Graphs
-├── NLP
-└── Model Optimization
-
-Systems
-├── Caching
-├── Message Queues
-├── Background Workers
-├── Distributed Systems
-├── Containerization
-└── High Availability
-```
-
----
-
-# 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mandarpatil-cmd&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="170"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mandarpatil-cmd&theme=tokyonight&hide_border=true" height="170"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mandarpatil-cmd&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
-</p>
-
----
-
-# 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mandarpatil-cmd&theme=tokyo-night&hide_border=true" alt="GitHub Contribution Graph"/>
-</p>
-
----
-
-# 🎯 Current Focus
-
-* Building production-oriented backend systems
-* Deepening FastAPI, Django and PostgreSQL expertise
-* Improving system design and distributed-systems knowledge
-* Building scalable AI-powered applications
-* Exploring asynchronous architectures and background processing
-* Improving database and query performance
-* Contributing to open-source projects
-* Strengthening algorithmic problem solving
-
----
-
-# 📫 Connect With Me
-
-<p align="left">
-  <a href="https://github.com/mandarpatil-cmd" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <a href="https://www.linkedin.com/in/mandar-patil-in/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
   </a>
 </p>
 
 ---
 
+## About
+
+I'm a Computer Science student at **VIT Pune** interested in building reliable backend systems, data-intensive applications, and practical AI tools.
+
+I enjoy working beyond basic CRUD applications: designing APIs and data models, processing asynchronous workloads, optimizing database queries, building analytics pipelines, and integrating machine learning into usable software. I care about understanding a system end to end—from the request lifecycle and storage layer to testing, observability, and deployment.
+
+## Technical Skills
+
+| Area | Technologies |
+|---|---|
+| **Languages** | Python, JavaScript, C++, Java, C |
+| **Backend** | FastAPI, Django, Node.js, REST APIs, WebSockets, SQLAlchemy |
+| **Databases** | PostgreSQL, TimescaleDB, MySQL, SQLite, MongoDB, Redis, Neo4j |
+| **AI / ML** | PyTorch, scikit-learn, Hugging Face, LLM applications, RAG, embeddings, Grad-CAM |
+| **Frontend & Visualization** | React, HTML, CSS, D3.js |
+| **Infrastructure & Tools** | Docker, Docker Compose, Linux, Git, GitHub, uv, pytest |
+
+---
+
+## Featured Projects
+
+### 1. Beacon — Privacy-First Web Analytics
+
+**FastAPI · PostgreSQL · TimescaleDB · React · Docker**  
+[Repository](https://github.com/mandarpatil-cmd/beacon)
+
+A self-hosted web analytics platform that collects pageviews and custom events without cookies or persistent visitor tracking. A lightweight browser tracker sends events to a FastAPI service, while TimescaleDB stores and aggregates the data for analytics dashboards.
+
+- Implemented batched event ingestion with validation, partial acceptance, idempotency, origin checks, and bot filtering.
+- Designed privacy-preserving daily visitor identifiers using HMAC-SHA256 salts; IP addresses are not stored.
+- Used TimescaleDB hypertables, compression and retention policies, and continuous aggregates for time-series analytics.
+- Built read APIs for summaries, time-series, traffic breakdowns, real-time visitors, and paginated event exports.
+- Added health/readiness endpoints, Prometheus metrics, structured logs, migrations, automated checks, and Docker-based workflows.
+
+### 2. Tender Pipeline — Public Procurement Data Automation
+
+**Python · SQLite · LLMs · Web Search · Email Integrations · pytest**  
+[Repository](https://github.com/mandarpatil-cmd/tender-pipeline)
+
+A three-stage automation pipeline that collects Award of Contract records from India's public procurement portal, enriches winning companies with publicly available contact details, and manages company-specific outreach.
+
+- Split the workflow into independent scraping, contact-enrichment, and outreach stages backed by a shared SQLite database.
+- Used an LLM with web search to look up public company email addresses and phone numbers.
+- Modelled tenders, awards, vendors, enrichment results, and outreach history separately to preserve the distinction between contracts and winning companies.
+- Built a local operations UI and database commands for queue inspection, imports, backups, restores, and status checks.
+- Added dry-run and preview defaults, explicit live-send controls, database backup/migration safeguards, and isolated tests that do not require network access or real credentials.
+
+### 3. AI Code Intelligence & Repository Analysis
+
+**React · Node.js · Tree-sitter · Neo4j · MongoDB · Redis · BullMQ · RAG**  
+[Repository](https://github.com/mandarpatil-cmd/repo-analyzer)
+
+An AI-assisted codebase analysis platform designed to turn source repositories into structured, searchable engineering knowledge.
+
+- Parse Python, JavaScript, and Java source code into syntax structures using Tree-sitter.
+- Represent files, functions, contributors, and code relationships in a Neo4j knowledge graph.
+- Use Redis and BullMQ for asynchronous repository analysis and pull-request review workflows.
+- Combine code chunking, embeddings, retrieval, and LLMs for natural-language codebase questions with file- and function-level references.
+- Integrate GitHub diffs for AI-assisted pull-request feedback and generate repository onboarding summaries.
+
+### 4. TimetableAI — Constraint-Based Schedule Generator
+
+**FastAPI · React · DSatur · Simulated Annealing · WebSockets · D3.js**  
+[Repository](https://github.com/mandarpatil-cmd/timetable-generator-app)
+
+A full-stack timetable generator that combines graph coloring and optimization to produce conflict-free schedules while improving soft scheduling preferences.
+
+- Model lecture sessions as graph nodes and teacher/student-group conflicts as edges.
+- Use **DSatur graph coloring** to construct an initial schedule.
+- Apply **Simulated Annealing** to optimize soft constraints while rejecting changes that introduce hard conflicts.
+- Visualize graph-coloring progress in real time with D3.js and WebSockets.
+- Support timetable filtering, CSV export, print views, and automated tests for scheduling constraints and API behavior.
+
+### 5. Brain Tumor MRI Classification & Explainable AI
+
+**PyTorch · EfficientNet-B0 · Grad-CAM · Monte Carlo Dropout · FastAPI · Gradio**  
+[Repository](https://github.com/mandarpatil-cmd/Brain-tumor-detection-app)
+
+A deep-learning project that classifies brain MRI images into four categories: glioma, meningioma, pituitary tumor, and no tumor. It pairs model predictions with visual explanations and uncertainty estimates.
+
+- Fine-tuned an EfficientNet-B0 model for four-class MRI image classification.
+- Generated Grad-CAM heatmaps to visualize image regions influencing predictions.
+- Used 30-pass Monte Carlo Dropout to estimate predictive uncertainty and flag ambiguous cases for review.
+- Exposed the model through a Gradio interface and FastAPI endpoints returning structured predictions and heatmap images.
+- Added pytest coverage for model behavior, Grad-CAM outputs, uncertainty estimation, and API endpoints.
+
+*This project is for research and educational purposes; it is not a clinical diagnostic system.*
+
+---
+
+## Additional Projects
+
+**Green AI Agent — Energy-Aware Email Classification**  
+*Python · FastAPI · scikit-learn · PyTorch · Transformers · SQLite · CodeCarbon*
+
+A cascading email-classification system that starts with TF-IDF and Logistic Regression, then escalates uncertain predictions to DistilBERT and DeBERTa. The FastAPI service exposes single and batch classification endpoints and records inference metrics.
+
+**FitBuddy — AI Fitness Plan Generator**  
+*FastAPI · Gemini · SQLite · Jinja2*
+
+An AI-powered web application that generates personalized seven-day workout plans, with a FastAPI backend, Gemini integration, and SQLite persistence.
+
+---
+
+## Engineering Interests
+
+- Backend architecture, API design, and asynchronous processing
+- Relational data modelling, indexing, query optimization, and time-series databases
+- Distributed systems, caching, queues, and observability
+- LLM applications, retrieval-augmented generation, and code intelligence
+- Graph algorithms, constraint solving, and optimization
+
+## GitHub Activity
+
 <p align="center">
-  <b>Build. Learn. Solve. Scale.</b>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mandarpatil-cmd&show_icons=true&hide_border=true&theme=transparent" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mandarpatil-cmd&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
 </p>
+
+---
+
+<p align="center"><b>Build systems. Understand trade-offs. Keep improving.</b></p>
